@@ -3,7 +3,7 @@
     "description": "Teste para a Zenvia utilizando o exemplo do Caixa Eletr\u0000nico",
     "type": "project",
     "require-dev": {
-        "phpunit/phpunit": "^8.4"
+        "phpunit/phpunit": "^12.5"
     },
     "authors": [
         {
